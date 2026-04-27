@@ -1,0 +1,21 @@
+x# Build folders
+build/
+out/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.out
+*.exe
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
